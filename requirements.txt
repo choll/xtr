@@ -71,7 +71,7 @@ sphinx==9.1.1
     #   breathe
     #   sphinx-rtd-theme
     #   sphinxcontrib-jquery
-sphinx-rtd-theme==3.1.0
+sphinx-rtd-theme==3.1.1
     # via -r requirements.in
 sphinxcontrib-applehelp==2.0.0
     # via sphinx
